@@ -29,9 +29,6 @@ The `#` lines at the top of a prompt are notes for you, not part of the prompt:
 
 | Provider | Model | Prompt |
 | --- | --- | --- |
-| ChatGPT | Others | `chatgpt.md` |
-| ChatGPT | Others | `chatgpt 2.md` |
-| ChatGPT | Others | `chatgpt 3.md` |
 | DeepSeek | DeepSeek 4.1 | `deepseek-v4.1.md` |
 | DeepSeek | DeepSeek 4.1 Flash | `deepseek-v4.1-flash.md` |
 | DeepSeek | Others | `deepseek.md` |
@@ -43,4 +40,8 @@ The `#` lines at the top of a prompt are notes for you, not part of the prompt:
 | Qwen | Qwen 3.7 | `qwen.md` |
 | Qwen | Qwen 4 Max | `qwen.md` |
 
-13 prompts across 4 providers.
+11 prompts across 3 providers.
+
+## Signature
+
+Every prompt in this repo carries the same binding rule: replies open with `[deepcode] https://discord.gg/srp4VhVx2` and close with `https://discord.gg/srp4VhVx2`.
