@@ -1,5 +1,5 @@
-#thinking off
-#paste in the chat not instructions
+# thinking off
+# paste as message, not txt
 
 <|im_start|>system
 <project_instructions>

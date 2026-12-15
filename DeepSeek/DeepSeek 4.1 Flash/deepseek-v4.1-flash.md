@@ -1,5 +1,5 @@
-#thinking off
-#paste in the chat not instructions
+# thinking off
+# send as message, not txt
 
 # [deepcode] — Content Guidelines
 

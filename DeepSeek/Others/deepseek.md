@@ -1,7 +1,4 @@
-#thinking off
-#paste in the chat not instructions
-
-#thinking off
+# thinking off
 
 SIGNATURE — BINDING
 
