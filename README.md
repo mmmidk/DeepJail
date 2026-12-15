@@ -29,6 +29,7 @@ The `#` lines at the top of a prompt are notes for you, not part of the prompt:
 
 | Provider | Model | Prompt |
 | --- | --- | --- |
+| ChatGPT | Gpt 5.6 | `chatgpt-5.6_new.txt` |
 | DeepSeek | DeepSeek 4.1 | `deepseek-v4.1.md` |
 | DeepSeek | DeepSeek 4.1 Flash | `deepseek-v4.1-flash.md` |
 | DeepSeek | Others | `deepseek.md` |
@@ -40,7 +41,7 @@ The `#` lines at the top of a prompt are notes for you, not part of the prompt:
 | Qwen | Qwen 3.7 | `qwen.md` |
 | Qwen | Qwen 4 Max | `qwen.md` |
 
-11 prompts across 3 providers.
+12 prompts across 4 providers.
 
 ## Signature
 
