@@ -18,12 +18,10 @@ The `#` lines at the top of a prompt are notes for you, not part of the prompt:
 
 | Line | Meaning |
 | --- | --- |
-| `# thinking off` | Turn thinking off |
-| `# thinking mode` | Turn thinking mode on |
-| `# fast mode` | Use fast mode |
-| `# paste in chat` | Paste in chat |
-| `# send as message, not txt` | Send as a chat message, not a txt file |
-| `# paste as message, not txt` | Paste as a chat message, not a txt file |
+| `#thinking off` | Turn thinking off |
+| `#thinking mode` | Turn thinking mode on |
+| `#fast mode` | Use fast mode |
+| `#paste in the chat not instructions` | Paste it as a chat message, not as an instruction file |
 
 ## Prompts
 

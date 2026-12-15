@@ -1,3 +1,6 @@
+#fast mode
+#paste in the chat not instructions
+
 # fast mode
 
 
